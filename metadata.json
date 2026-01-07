@@ -1,0 +1,7 @@
+{
+    "name": "CryptoCoin",
+    "symbol": "CCOIN",
+    "description": "CryptoCoin token (devnet).",
+    "image": "https://raw.githubusercontent.com/kdc777/cryptocoin-metadata/main/cryptocoin.png",
+    "attributes": [{ "trait_type": "project", "value": "CryptoCoin" }]
+  }
